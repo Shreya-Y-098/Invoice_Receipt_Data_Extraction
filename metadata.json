@@ -1,0 +1,8 @@
+{
+  "name": "Invoice & Receipt Data Extraction",
+  "description": "AI-powered invoice and receipt data extraction, rule-based validation, side-by-side verification, and accuracy benchmarking using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
