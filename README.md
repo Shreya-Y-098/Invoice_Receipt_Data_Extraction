@@ -96,6 +96,9 @@ Final invoice total
 
 **Project Structure**
 
+## Project Structure
+
+```text
 invoice-receipt-data-extraction/
 │
 ├── src/
@@ -113,7 +116,7 @@ invoice-receipt-data-extraction/
 ├── .env.example
 ├── .gitignore
 └── README.md
-
+```
 Note: The exact folders and files may vary depending on your project version.
 
 **Installation and Setup**
