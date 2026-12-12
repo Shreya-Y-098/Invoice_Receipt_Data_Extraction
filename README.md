@@ -1,14 +1,14 @@
-Invoice & Receipt Data Extraction System
+**Invoice & Receipt Data Extraction System**
 
 An AI-powered web application that automates invoice and receipt data extraction using Google Gemini AI. The system extracts important financial information from PDF and image files, validates the extracted data, identifies calculation mismatches, and generates structured output.
 
-Overview
+**Overview**
 
 Manual invoice processing can be time-consuming and prone to human errors. This project aims to simplify invoice management by using Artificial Intelligence to extract, organize, and validate invoice information automatically.
 
 Users can upload invoices or receipts and obtain structured information in a user-friendly interface.
 
-Features
+**Features**
 
 Invoice Upload: Supports PDF, JPG, JPEG, and PNG formats.
 
@@ -30,7 +30,7 @@ Data Export: Supports exporting extracted information in JSON and CSV formats.
 
 Extraction History: Provides access to previously recorded extraction results, depending on application storage.
 
-Technologies Used
+**Technologies Used**
 
 Technology
 
@@ -94,7 +94,7 @@ Discount
 
 Final invoice total
 
-Project Structure
+**Project Structure**
 
 invoice-receipt-data-extraction/
 │
@@ -116,21 +116,20 @@ invoice-receipt-data-extraction/
 
 Note: The exact folders and files may vary depending on your project version.
 
-Installation and Setup
-
-1. Clone the repository
+**Installation and Setup**
+**1** **Clone the repository**
 
 git clone YOUR_GITHUB_REPOSITORY_URL
 
-2. Open the project folder
+**2. Open the project folder**
 
 cd invoice-receipt-data-extraction
 
-3. Install dependencies
+**3. Install dependencies**
 
 npm install
 
-4. Configure the Gemini API key
+**4. Configure the Gemini API key**
 
 Create a .env file in the root directory and add:
 
@@ -144,17 +143,17 @@ https://aistudio.google.com/apikey
 
 Important: Never upload your .env file or expose your API key on GitHub.
 
-5. Run the application
+**5. Run the application**
 
 npm run dev
 
-6. Open in your browser
+**6. Open in your browser**
 
 Visit:
 
 http://localhost:3000
 
-API Endpoints
+**API Endpoints**
 
 Method
 
@@ -198,7 +197,7 @@ POST
 
 Validates edited invoice data
 
-Testing
+**Testing**
 
 The application includes synthetic invoice samples to evaluate extraction performance.
 
@@ -214,7 +213,7 @@ PDF and image invoice processing.
 
 Financial calculation validation.
 
-Future Enhancements
+**Future Enhancements**
 
 Database integration for permanent invoice storage.
 
@@ -232,7 +231,7 @@ Integration with accounting software.
 
 Advanced financial reports and analytics.
 
-Limitations
+**Limitations**
 
 Extraction accuracy depends on invoice quality and formatting.
 
@@ -244,12 +243,12 @@ Internet connectivity is required for AI-based extraction.
 
 Financial information should be verified before use.
 
-Project Objective
+**Project Objective**
 
 The main objective of this project is to develop an intelligent invoice-processing system that reduces manual data entry, improves extraction efficiency, minimizes calculation errors, and simplifies financial document management.
 
-License
+**License**
 
 This project is developed for educational and demonstration purposes. A license can be added when the project is ready for distribution.
 
-Developed as an AI-based Invoice & Receipt Data Extraction Project.
+**Developed as an AI-based Invoice & Receipt Data Extraction Project.**
